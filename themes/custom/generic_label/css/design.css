@@ -181,9 +181,7 @@ img[src*="/inline-images/"].align-center {
 }
 .site-sidebar .block-menu ul.menu a:hover { text-decoration: underline; }
 
-/* A muted olive stripe and black rules frame the page like a printed label. */
 .site-header-wrap {
-  border-block-start: 12px solid var(--stripe);
   border-block-end: 2px solid var(--ink);
 }
 .site-header { min-block-size: 86px; }
@@ -228,7 +226,7 @@ h1, h2, h3, h4, .display-title {
   text-transform: uppercase;
   overflow-wrap: anywhere;
 }
-h1.page-title { border-block-end: 7px solid var(--stripe); padding-block-end: .25em; }
+h1.page-title { border-block-end: 14px solid var(--stripe); padding-block-end: .25em; }
 .eyebrow { margin-block-end: 16px; }
 .site-hero {
   margin-block-start: clamp(24px, 4vw, 48px);

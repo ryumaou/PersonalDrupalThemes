@@ -14,7 +14,8 @@
       align-items: center;
       gap: clamp(16px, 4vw, 48px);
     }
-    .preview-hero h1 { font-size: clamp(44px, 7vw, 100px); }
+    .preview-page-title { margin-block-start: clamp(24px, 4vw, 48px); }
+    .preview-hero .display-title { font-size: clamp(44px, 7vw, 100px); line-height: .98; letter-spacing: -.055em; }
     .packages {
       display: flex;
       position: relative;
@@ -87,10 +88,11 @@
     </div>
   </header>
   <main class="site-shell" id="main-content" tabindex="-1">
+    <h1 class="page-title preview-page-title">Home</h1>
     <section class="site-hero preview-hero" aria-labelledby="preview-title">
       <div>
         <span class="eyebrow">Drupal theme preview</span>
-        <h1 id="preview-title">Generic<br>Label</h1>
+        <h2 class="display-title" id="preview-title">Generic<br>Label</h2>
         <p class="prose">Black ink, white paper, and a strip of grey-green. A Drupal theme inspired by the no-frills grocery aisle of the 1980s.</p>
         <div class="design-actions"><a class="design-button" href="#pantry">Browse the pantry</a></div>
       </div>
