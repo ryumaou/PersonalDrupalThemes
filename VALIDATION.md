@@ -1,5 +1,9 @@
 # Validation
 
+## Generic Label
+
+`npm run validate` passed for all 13 themes, including provenance hashes, YAML and CSS parsing, Twig syntax, local assets, and the repository’s menu and behavior checks. Edge rendered the Generic Label static preview at 1440, 390, and 320 CSS pixels. The local stencil font loaded, same-page links resolved, and the preview had no horizontal overflow at those widths. Live Drupal rendering was not tested.
+
 ## Four additional themes — October 14, 2026
 
 Added Attio, Branding, Workflow and Writer with independent starterkit files, reference tokens, local licensed fonts, reusable Twig components and static previews. All four copy the latest selective main-menu expansion hook and native disclosure template, including corrected spacing and submenu visibility. Existing themes were left unchanged.

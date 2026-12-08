@@ -1,6 +1,6 @@
 # Personal Drupal Themes
 
-Twelve independent Drupal 11 themes based on the style references in DesignFiles. Each includes the actual Drupal 11.3.0 core starterkit templates, CSS, icons and preprocessing hook, renamed and configured like generated themes, then extended with its own design. The core Stable9 base theme is retained, as in the official starterkit. No theme depends on another theme in this repository.
+Thirteen independent Drupal 11 themes based on the style references in DesignFiles. Each includes the actual Drupal 11.3.0 core starterkit templates, CSS, icons and preprocessing hook, renamed and configured like generated themes, then extended with its own design. The core Stable9 base theme is retained, as in the official starterkit. No theme depends on another theme in this repository.
 
 | Design document | Theme | Machine name |
 | --- | --- | --- |
@@ -11,6 +11,7 @@ Twelve independent Drupal 11 themes based on the style references in DesignFiles
 | [14IslandsDesign.md](DesignFiles/14IslandsDesign.md) | 14islands | [fourteen_islands](themes/custom/fourteen_islands) |
 | [BPowellDeisgn.md](DesignFiles/BPowellDeisgn.md) | Bpowell | [bpowell](themes/custom/bpowell) |
 | [EvernoteDesign.md](DesignFiles/EvernoteDesign.md) | Evernote | [evernote](themes/custom/evernote) |
+| [GenericLabelDesign.md](DesignFiles/GenericLabelDesign.md) | Generic Label | [generic_label](themes/custom/generic_label) |
 | [GhostDesign.md](DesignFiles/GhostDesign.md) | Ghost | [ghost](themes/custom/ghost) |
 | [GitHubDesign.md](DesignFiles/GitHubDesign.md) | GitHub | [github](themes/custom/github) |
 | [GoodnoetsDesign.md](DesignFiles/GoodnoetsDesign.md) | Goodnotes | [goodnotes](themes/custom/goodnotes) |
@@ -37,7 +38,7 @@ Main menu blocks starting at level 1 load dropdown children for both real page l
 
 Use Drupal's `<nolink>` or `<button>` destination for a parent that has no page. Parents with visible children use a native disclosure that opens with click, touch, Enter or Space, including when JavaScript is unavailable. Parents with real URLs retain their links. Primary-navigation list-item icons are suppressed only for parents with native disclosures, so page-less parents show one triangle and real page links retain their expanded/collapsed icons. Rebuild Drupal caches after installing these changes.
 
-Menu blocks placed in either sidebar also use vertical lists, hidden and indented children, hover/focus opening for linked parents, and native disclosures for page-less main-menu parents. This applies to all twelve themes, including Substack’s default sidebar layout.
+Menu blocks placed in either sidebar also use vertical lists, hidden and indented children, hover/focus opening for linked parents, and native disclosures for page-less main-menu parents. This applies to all thirteen themes, including Substack’s default sidebar layout.
 
 ## Inline images
 

@@ -1,0 +1,32 @@
+:root {
+  --canvas: #fff;
+  --surface: #fff;
+  --ink: #161713;
+  --heading: var(--ink);
+  --muted: #4e5548;
+  --border: var(--ink);
+  --link: #343e2e;
+  --stripe: #aab19e;
+  --olive-dark: #353d31;
+  --action: var(--ink);
+  --action-ink: #fff;
+  --body-font: Arial, Helvetica, sans-serif;
+  --display-font: "Allerta Stencil", "Arial Black", sans-serif;
+  --label-font: "Courier New", monospace;
+  --display-size: 104px;
+  --display-weight: 400;
+  --display-leading: .98;
+  --display-tracking: -.055em;
+  --heading-size: 42px;
+  --page-max-width: 1180px;
+  --section-gap: 48px;
+  --element-gap: 24px;
+  --card-padding: 24px;
+  --radius-cards: 0;
+  --radius-buttons: 0;
+  --radius-inputs: 0;
+  --radius-tags: 0;
+  --band-bg: var(--stripe);
+  --band-ink: var(--ink);
+  --footer-bg: var(--stripe);
+}

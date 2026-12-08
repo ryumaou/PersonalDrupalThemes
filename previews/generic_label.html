@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Generic Label | Drupal theme preview</title>
+  <link rel="stylesheet" href="../themes/custom/generic_label/css/tokens.css">
+  <link rel="stylesheet" href="../themes/custom/generic_label/css/fonts.css">
+  <link rel="stylesheet" href="../themes/custom/generic_label/css/design.css">
+  <style>
+    .preview-hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+      align-items: center;
+      gap: clamp(16px, 4vw, 48px);
+    }
+    .preview-hero h1 { font-size: clamp(44px, 7vw, 100px); }
+    .packages {
+      display: flex;
+      position: relative;
+      align-items: end;
+      justify-content: center;
+      min-width: 0;
+      padding: 24px 10px 14px;
+      isolation: isolate;
+    }
+    .packages::before {
+      position: absolute;
+      z-index: -1;
+      inset: 39% 0 0;
+      content: "";
+      background: var(--stripe);
+      border-block-end: 2px solid var(--ink);
+    }
+    .package {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      width: 47%;
+      min-width: 0;
+      padding: 12px;
+      color: var(--ink);
+      font: 700 clamp(8px, 1vw, 11px)/1.2 var(--label-font);
+      background: linear-gradient(#fff 0 42%, #aab19e 42% 62%, #fff 62%);
+      border: 2px solid var(--ink);
+    }
+    .package strong {
+      font: 400 clamp(16px, 3.25vw, 42px)/.98 var(--display-font);
+      letter-spacing: -.07em;
+    }
+    .package--box {
+      min-height: clamp(150px, 23vw, 270px);
+      margin-inline-end: -9px;
+      box-shadow: 7px -6px 0 -1px #d3d7cc, 7px -6px 0 1px var(--ink);
+      transform: rotate(-6deg);
+    }
+    .package--can {
+      min-height: clamp(116px, 17vw, 194px);
+      border-block-width: 5px;
+      border-radius: 10% / 5%;
+      background: linear-gradient(90deg, #1617131f, transparent 21% 74%, #16171326),
+        linear-gradient(#fff 0 41%, #aab19e 41% 63%, #fff 63%);
+      transform: rotate(5deg);
+    }
+    .preview-content h2 { margin-block-end: 18px; }
+    .preview-content .design-card a { color: inherit; }
+    .preview-details { margin-block-start: var(--section-gap); }
+    @media (max-width: 760px) {
+      .preview-hero { grid-template-columns: 1fr; }
+      .packages { max-width: 390px; }
+      .package strong { font-size: clamp(22px, 7vw, 38px); }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header-wrap">
+    <div class="site-header">
+      <div class="site-brand"><div class="site-name"><a href="generic_label.html">Generic Label</a></div></div>
+      <nav class="site-navigation" aria-label="Primary navigation">
+        <ul class="menu">
+          <li><a href="#pantry">Pantry</a></li>
+          <li><a href="#about">About the theme</a></li>
+          <li><a href="index.html">All previews</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="site-shell" id="main-content" tabindex="-1">
+    <section class="site-hero preview-hero" aria-labelledby="preview-title">
+      <div>
+        <span class="eyebrow">Drupal theme preview</span>
+        <h1 id="preview-title">Generic<br>Label</h1>
+        <p class="prose">Black ink, white paper, and a strip of grey-green. A Drupal theme inspired by the no-frills grocery aisle of the 1980s.</p>
+        <div class="design-actions"><a class="design-button" href="#pantry">Browse the pantry</a></div>
+      </div>
+      <div class="packages" aria-hidden="true">
+        <div class="package package--box"><span>CEREAL</span><strong>CORN<br>FLAKES</strong><span>NET WT 18 OZ</span></div>
+        <div class="package package--can"><span>CANNED GOODS</span><strong>SWEET<br>PEAS</strong><span>NET WT 15 OZ</span></div>
+      </div>
+    </section>
+
+    <section class="site-grid preview-content" id="pantry" aria-labelledby="pantry-title">
+      <div>
+        <h2 id="pantry-title">Pantry</h2>
+        <div class="design-grid">
+          <article class="design-card"><h3>Corn flakes</h3><p>Toasted maize flakes for breakfast or a crunchy topping.</p></article>
+          <article class="design-card"><h3>Sweet peas</h3><p>Cooked green peas, ready to heat and serve.</p></article>
+          <article class="design-card"><h3>Tomato soup</h3><p>A smooth soup made with tomato purée.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="site-features" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About the theme</h2>
+      <p class="prose">Use Generic Label for a blog, a catalog, or any Drupal site. The pantry cards above show how the theme can present short pieces of content.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="site-footer-inner"><a href="index.html">All Drupal theme previews</a></div>
+  </footer>
+</body>
+</html>

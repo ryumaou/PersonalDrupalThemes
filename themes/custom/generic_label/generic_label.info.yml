@@ -1,0 +1,40 @@
+name: Generic Label
+type: theme
+'base theme': stable9
+version: 1.0.0
+libraries:
+  - generic_label/base
+  - generic_label/messages
+  - core/normalize
+  - generic_label/design
+libraries-extend:
+  user/drupal.user:
+    - generic_label/user
+  core/drupal.dropbutton:
+    - generic_label/dropbutton
+  core/drupal.dialog:
+    - generic_label/dialog
+  file/drupal.file:
+    - generic_label/file
+  core/drupal.item-list:
+    - generic_label/item-list
+  core/drupal.progress:
+    - generic_label/progress
+  core/drupal.tablesort:
+    - generic_label/drupal.tablesort
+description: "Black ink, white paper, and grey-green stripes inspired by generic grocery packaging."
+core_version_requirement: ^11
+generator: starterkit_theme:11.3.0
+regions:
+  header: Branding
+  primary_menu: Primary navigation
+  secondary_menu: Actions
+  breadcrumb: Breadcrumb
+  highlighted: Status messages
+  help: Help
+  hero: Hero
+  content: Content
+  sidebar_first: Left sidebar
+  sidebar_second: Right sidebar
+  feature: Feature sections
+  footer: Footer

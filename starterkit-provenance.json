@@ -5,6 +5,11 @@
   "generation": "Copied official starterkit, applied generator filename/content substitutions, excluded generator-only files, set generated metadata, then applied custom designs.",
   "themes": [
     {
+      "design": "GenericLabelDesign.md",
+      "machine_name": "generic_label",
+      "name": "Generic Label"
+    },
+    {
       "design": "14IslandsDesign.md",
       "machine_name": "fourteen_islands",
       "name": "14islands"
