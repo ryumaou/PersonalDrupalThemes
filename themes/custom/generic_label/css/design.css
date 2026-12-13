@@ -9,9 +9,12 @@ button:disabled { cursor: default; opacity: .5; }
 .site-header,.site-shell,.site-footer-inner { width: min(calc(100% - 48px),var(--page-max-width)); margin-inline: auto; }
 .site-header { display: flex; align-items: center; flex-wrap: wrap; gap: 24px; padding-block: 20px; }
 .site-header > .site-brand { margin-inline-end: auto; }
+.site-brand-identity { display: flex; align-items: center; gap: 12px; }
+.site-brand-identity .site-name { min-width: 0; }
+.site-brand-identity .site-logo { flex: none; }
 .site-brand .site-name { font-size: 22px; font-weight: 600; }
 .site-brand .site-name a { color: var(--heading); text-decoration: none; }
-.site-brand .site-logo img { max-height: 40px; width: auto; }
+.site-brand .site-logo img { display: block; max-height: 40px; width: auto; }
 .site-brand .site-slogan { font-size: 14px; }
 .site-navigation ul.menu,.site-actions ul.menu { display: flex; gap: 24px; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; }
 .site-navigation li,.site-actions li { padding: 0; }
